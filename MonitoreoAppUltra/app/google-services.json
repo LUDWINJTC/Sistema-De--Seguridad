@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "917492273478",
+    "project_id": "system-monitoreo",
+    "storage_bucket": "system-monitoreo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917492273478:android:7fadc02692cf5bb730d547",
+        "android_client_info": {
+          "package_name": "com.tuempresa.monitoreoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2oVGos9xNlIGFC5A113kXTN_GDzgPJZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
